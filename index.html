@@ -1,17 +1,35 @@
 <!doctype html><html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Home · Masareef</title><style>
-:root{--p:#4C5FD5;--v:#7A5CD8;--t:#1FA393;--bg:#F5F6FB;--card:#fff;--tx:#1B1F33;--mu:#5B6178}
+:root{--p:#4C5FD5;--v:#7A5CD8;--t:#1FA393;--bg:#F5F6FB;--card:#fff;--tx:#1B1F33;--mu:#5B6178;--ln:rgba(127,127,127,.22)}
 @media (prefers-color-scheme:dark){:root{--bg:#0E1120;--card:#171B2E;--tx:#E6E8F5;--mu:#A3A8C3}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.75}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.8}
 header{background:linear-gradient(135deg,var(--p),var(--v) 55%,var(--t));color:#fff;padding:40px 16px 56px;text-align:center}
 header h1{margin:0;font-size:28px}header p{margin:6px 0 0;opacity:.9}
-main{max-width:760px;margin:-32px auto 40px;padding:0 16px}
-section{background:var(--card);border-radius:20px;padding:20px 22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-h2{font-size:19px;margin:18px 0 6px;color:var(--p)}h2:first-child{margin-top:0}
+main{max-width:800px;margin:-32px auto 40px;padding:0 16px}
+section{background:var(--card);border-radius:16px;padding:24px 26px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h2{font-size:18px;margin:26px 0 6px;color:var(--p);padding-top:14px;border-top:1px solid var(--ln)}
+h3{font-size:16px;margin:14px 0 4px}
+.doc-title{font-size:22px;margin:0 0 2px}
 .mu{color:var(--mu);font-size:14px}a{color:var(--p)}nav{text-align:center;margin:8px 0 0}nav a{color:#fff;margin:0 8px;opacity:.95}
 .lang{display:inline-block;background:rgba(127,127,127,.12);border-radius:999px;padding:2px 12px;font-size:13px;margin-bottom:8px}
+.toc{columns:2;column-gap:28px;padding-inline-start:20px;margin:10px 0 0;font-size:15px}
+@media (max-width:560px){.toc{columns:1}}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0}
+th,td{overflow-wrap:anywhere;border:1px solid var(--ln);padding:8px 10px;vertical-align:top;text-align:start}
+th{background:rgba(127,127,127,.08)}
+li{margin:3px 0}
 </style></head><body>
-<header><h1>Masareef | مصاريف</h1><p>سجّل مصاريفك وتابع ميزانيتك بسهولة</p><nav><a href="index.html">الرئيسية</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="delete-account.html">حذف الحساب</a></nav></header>
-<main><section dir="rtl"><span class="lang">العربية</span><h2>عن التطبيق</h2><p>Masareef تطبيق أندرويد بيساعدك تسجّل مصاريفك اليومية بتصنيفات، وتتابع ميزانيتك الشهرية والمصاريف الثابتة، وتشوف تقارير يومية وأسبوعية وشهرية وسنوية.</p>
-<p>بياناتك محفوظة على موبايلك، وحفظ نسخة أونلاين اختياري.</p><p class="mu">للتواصل: <a href="mailto:Masareef9@gmail.com">Masareef9@gmail.com</a></p></section><section dir="ltr" lang="en"><span class="lang">English</span><h2>About</h2><p>Masareef is an Android app for logging daily expenses by category, tracking monthly budgets and fixed expenses, and viewing daily, weekly, monthly and yearly reports.</p>
-<p>Your data stays on your phone. Keeping an online copy is optional.</p><p class="mu">Contact: <a href="mailto:Masareef9@gmail.com">Masareef9@gmail.com</a></p></section></main></body></html>
+<header><h1>Masareef | مصاريف</h1><p>تطبيق لتسجيل المصروفات ومتابعة الميزانية</p><nav><a href="index.html">الرئيسية</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="delete-account.html">حذف الحساب</a></nav></header>
+<main>
+<section dir="rtl"><span class="lang">العربية</span>
+<h2>عن التطبيق</h2><p>Masareef تطبيق لنظام أندرويد لتسجيل المصروفات اليومية وتصنيفها، ومتابعة الميزانية الشهرية والمصروفات الثابتة، وعرض تقارير يومية وأسبوعية وشهرية وسنوية.</p>
+<p>تُحفظ بياناتك على جهازك، وحفظ نسخة احتياطية سحابية خدمة اختيارية.</p>
+<p><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a> · <a href="delete-account.html">حذف الحساب والبيانات</a></p><p class="mu">للتواصل: <a href="mailto:Masareef9@gmail.com">Masareef9@gmail.com</a></p>
+</section>
+
+<section dir="ltr" lang="en" id="en"><span class="lang">English</span>
+<h2>About</h2><p>Masareef is an Android app for recording and categorizing daily expenses, tracking monthly budgets and fixed expenses, and viewing daily, weekly, monthly and yearly reports.</p>
+<p>Your data is stored on your device. Keeping a cloud backup is optional.</p>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="delete-account.html">Account and Data Deletion</a></p><p class="mu">Contact: <a href="mailto:Masareef9@gmail.com">Masareef9@gmail.com</a></p>
+</section>
+</main></body></html>
